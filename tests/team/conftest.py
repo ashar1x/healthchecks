@@ -5,6 +5,10 @@ role rules through Django's test client.  Fixtures build the smallest state
 that matches docs/01-scope-and-test-basis.md (roles: project owner, rw member,
 ro member, rw key, ro key - BR-04).
 """
+# A4 gate demonstration: the deliberate assertion weakening (73a4e914) was
+# reverted by e151bfd0, restoring all assertions. This comment-only commit
+# exists so the workflow's paths filter re-triggers the Mutation Testing gate
+# against the restored tests.
 from __future__ import annotations
 
 import pytest
